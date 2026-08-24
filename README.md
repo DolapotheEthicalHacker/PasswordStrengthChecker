@@ -1,5 +1,3 @@
-# DolapoTester — Password Strength Checker 
-
 # DolapoTester — Password Strength Checker (v2)
 
 A command-line tool that checks how strong a password actually is — not just whether it "looks" strong.
